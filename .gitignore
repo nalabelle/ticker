@@ -6,6 +6,8 @@
 !hacs.json
 !LICENSE
 !README.md
+!flake.nix
+!flake.lock
 
 # Allow GitHub config
 !.github/
